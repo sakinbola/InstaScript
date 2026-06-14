@@ -1,0 +1,14 @@
+# Environment & secrets
+.env
+session.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
